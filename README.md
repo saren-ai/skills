@@ -59,7 +59,7 @@ This repo will grow over time. If you want to see what I'm building or request a
 
 I'm a fractional CMO and AI ops consultant. These skills come out of real engagements — the stuff I find myself doing repeatedly that's worth encoding into a reusable workflow.
 
-More at [saren.ai](https://saren.ai) — or check out the [AI Playbook](https://saren.ai/thinking) for the thinking behind these tools.
+More at [saren.ai](https://saren.ai)
 
 ---
 
